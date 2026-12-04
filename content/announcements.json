@@ -12,7 +12,15 @@
     "status": "published",
     "publishedAt": "2026-12-04T06:00:00.000Z",
     "previewVersion": "61-mx8kt47k",
-    "previewHeight": 800
+    "previewHeight": 800,
+    "images": [
+      {
+        "src": "/media/announcement-61/de5b6db6-d199-4c51-b740-807b1bce90d6.webp",
+        "alt": "WhatsApp Image 2026 12 04 at 11.23.52",
+        "width": 1800,
+        "height": 1273
+      }
+    ]
   },
   {
     "number": 60,
